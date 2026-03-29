@@ -1,0 +1,12 @@
+name = "ai-gateway-blackroad"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+workers_dev = true
+
+[vars]
+CLERK_FRONTEND = "https://dear-vulture-2.clerk.accounts.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-gateway"
+database_id = "6dbdde3d-60f9-4bdc-ac0b-b1e2f871fcbb"
